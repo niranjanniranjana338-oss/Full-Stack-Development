@@ -1,0 +1,173 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #edf3f9;
+    margin: 0;
+    text-align: center;
+}
+
+/* Header */
+
+header {
+    background-color: #243b55;
+    color: white;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 19px;
+}
+
+/* Main Section */
+
+main {
+    padding: 30px 15px;
+}
+
+/* Student Details */
+
+.details {
+    background-color: white;
+    width: 60%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #c5d1df;
+}
+
+.details h2 {
+    color: #243b55;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.info {
+    width: fit-content;
+    max-width: 100%;
+    margin: auto;
+    text-align: left;
+}
+
+.info p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+/* Student Image */
+
+.profile {
+    margin: 30px auto;
+}
+
+.profile img {
+    width: 280px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid white;
+    box-shadow: 0 4px 15px #aab8c8;
+}
+
+.profile h3 {
+    color: #243b55;
+    font-size: 20px;
+    margin: 18px;
+}
+
+/* Academics Button */
+
+.link {
+    display: inline-block;
+    background-color: #243b55;
+    color: white;
+    padding: 14px 35px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 17px;
+    margin: 10px;
+}
+
+.link:hover {
+    background-color: #426b91;
+}
+
+/* Academic Page */
+
+.marks {
+    background-color: white;
+    width: 90%;
+    margin: 55px auto;
+    padding: 35px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #cccccc;
+    box-sizing: border-box;
+}
+
+.marks h2 {
+    color: #243b55;
+    font-size: 27px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 2px solid #243b55;
+    padding: 22px 8px;
+    font-size: 16px;
+    text-align: center;
+}
+
+th {
+    background-color: #243b55;
+    color: white;
+}
+
+td {
+    background-color: #e3edf7;
+    color: #243b55;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    background-color: #243b55;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobile Screen */
+
+@media screen and (max-width: 650px) {
+
+    .details {
+        width: 85%;
+    }
+
+    .profile img {
+        width: 230px;
+        height: 220px;
+    }
+
+    .marks {
+        overflow-x: auto;
+    }
+
+}
